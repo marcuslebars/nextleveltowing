@@ -1,0 +1,13 @@
+{
+  "name": "nextleveltowing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for Next Level Towing (nextleveltowing.ca), Midland, Ontario",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
